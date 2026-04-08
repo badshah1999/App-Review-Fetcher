@@ -12,6 +12,7 @@
   "type": "commonjs",
   "dependencies": {
     "app-store-scraper": "^0.18.0",
+    "csv-parser": "^3.2.0",
     "google-play-scraper": "^10.1.2"
   }
 }
